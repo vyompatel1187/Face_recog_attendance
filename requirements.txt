@@ -1,0 +1,9 @@
+# pip install -r requirements.txt
+# user python 3.11 env
+
+pillow
+opencv-python
+mysql-connector-python
+numpy
+dlib
+face_recognition

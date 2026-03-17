@@ -1,0 +1,24 @@
+# Python cache files
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# Environment variables (SECRET)
+
+.env
+
+# Trained model files
+
+*.pkl
+
+
+# System files (Mac/Windows)
+
+.DS_Store
+Thumbs.db
+
+
+venv/
